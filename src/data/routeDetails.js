@@ -1,0 +1,62 @@
+export const products = {
+  '/web': ['Web Hosting', 'Host a website, store or content platform with a web control panel.', ['Site capacity', 'PHP and database compatibility', 'Backup and restore'], ['Portfolio and brochure sites', 'Content publishing', 'Small online stores']],
+  '/vps': ['KVM VPS Hosting', 'Run your own applications on a virtual machine with root access and control over the operating system.', ['vCPU allocation', 'RAM and disk capacity', 'Linux or Windows templates'], ['Application servers', 'Development environments', 'Private services']],
+  '/cloud': ['Cloud Hosting', 'Plan application infrastructure and migrations around the environment your workload needs.', ['Environment sizing', 'Traffic and storage growth', 'Migration and rollback'], ['Application hosting', 'AWS or GCP migrations', 'Staging and production']],
+  '/bare-metal': ['Bare Metal Servers', 'Size a dedicated physical machine for workloads with sustained CPU, memory or storage demands.', ['Physical processor', 'Memory capacity', 'Drive layout and redundancy'], ['Database servers', 'Game server fleets', 'Virtualization hosts']],
+  '/vds': ['Virtual Dedicated Servers', 'Plan isolated CPU capacity for applications with predictable resource requirements.', ['Dedicated vCPU allocation', 'Memory headroom', 'Storage capacity'], ['Busy databases', 'Application workers', 'Multi-service deployments']],
+  '/s3': ['S3 Object Storage', 'Store application files and backups in buckets with explicit permissions and retention rules.', ['Stored data volume', 'Request volume', 'Transfer and retention'], ['Backups', 'Static assets', 'Application uploads']],
+  '/woocommerce': ['WooCommerce Hosting', 'Prepare your storefront for checkout traffic, inventory sync and scheduled jobs.', ['PHP and database requirements', 'Checkout concurrency', 'Staging and backups'], ['Small storefronts', 'Seasonal campaigns', 'Catalog migrations']],
+  '/wordpress': ['WordPress Hosting', 'Plan a WordPress environment around your content, plugins and update schedule.', ['PHP compatibility', 'Database storage', 'Caching and backup strategy'], ['Blogs', 'Publisher sites', 'WordPress migrations']],
+  '/email': ['Business Email Hosting', 'Plan mailboxes and DNS for reliable delivery on a domain you own.', ['Mailbox count', 'Storage per user', 'MX, SPF, DKIM and DMARC'], ['Team mailboxes', 'Business domains', 'Mailbox migrations']],
+  '/domains': ['Domain Names', 'Manage the identity and DNS records that connect users to your site and services.', ['Domain extension', 'Registration and renewal', 'DNS record management'], ['New websites', 'Domain transfers', 'Email routing']],
+  '/discord': ['Discord Bot Hosting', 'Run persistent Node.js or Python bot processes and keep credentials outside source control.', ['Runtime and dependencies', 'Memory usage', 'Process management'], ['Moderation bots', 'Community automation', 'Game integrations']],
+  '/ai-compute': ['AI Compute', 'Estimate GPU memory and throughput for training, fine-tuning or serving a model.', ['Model memory footprint', 'Batch size and concurrency', 'Dataset and checkpoint storage'], ['Model inference', 'Training jobs', 'Batch processing']],
+  '/reseller': ['VPS Reseller Hosting', 'Plan the virtual machines, tenant isolation and support you need to offer hosting under your own brand.', ['Tenant allocation', 'Provisioning requirements', 'Support ownership'], ['Managed service providers', 'Agencies', 'White-label hosting']],
+  '/cloud-gaming': ['Cloud Gaming', 'Prepare your device and connection for streaming gameplay.', ['Connection stability', 'Device and input compatibility', 'Session requirements'], ['Remote gameplay', 'Console streaming', 'Short play sessions']],
+}
+
+export const games = {
+  '/game-server-hosting': ['Dedicated game worlds for multiplayer communities.', 'List the games you want to run, player counts and content packs.', 'Schedule updates and separate save backups from live server files.'],
+  '/minecraft-hosting': ['Run a Minecraft world for friends or build a larger community server.', 'Choose vanilla, Paper for plugins, or a compatible Forge or Fabric build for mods.', 'Budget memory for view distance, modpacks and concurrent players.'],
+  '/fivem-hosting': ['Build a dedicated GTA V roleplay server around your own community.', 'Plan the resource pack and any framework dependencies, including its database.', 'Test custom scripts and asset downloads before increasing player slots.'],
+  '/palworld-hosting': ['Keep a persistent Palworld world available for returning players.', 'Set world rules, player limits and access for your group.', 'Back up world saves before game updates or configuration changes.'],
+  '/7days-hosting': ['Host a persistent survival world for your 7 Days to Die group.', 'Choose a map, configure the horde schedule and set player limits.', 'Allow memory and disk space for larger maps and long-running saves.'],
+  '/ark-ascended-hosting': ['Prepare an ARK: Survival Ascended server for a shared map.', 'Choose a map and verify cross-platform compatibility for each mod.', 'Budget resources for structures, tames and concurrent survivors.'],
+  '/ark-evolved-hosting': ['Run an ARK: Survival Evolved world for a private tribe or community.', 'Set the map, rates, access rules and Steam Workshop mod set.', 'Keep matching backups of world and character data before updates.'],
+  '/arma-3-hosting': ['Host a dedicated Arma 3 server for missions and organized operations.', 'Package mission files and pin the mod versions required for each operation.', 'Test headless-client requirements and mission performance under load.'],
+  '/arma-reforger-hosting': ['Set up a multiplayer Arma Reforger server for organized sessions.', 'Choose a scenario and validate Workshop dependencies before deployment.', 'Confirm platform compatibility and test session capacity with players.'],
+  '/cs2-hosting': ['Run Counter-Strike 2 community matches and training sessions.', 'Plan maps, match rules and any server plugins you intend to use.', 'Select a region that minimizes latency for the people joining matches.'],
+  '/dayz-hosting': ['Set up a DayZ survival server with your preferred rules and map.', 'Track mission files, Workshop dependencies and economy settings.', 'Back up persistence files before changing mods or resetting loot.'],
+  '/enshrouded-hosting': ['Keep an Enshrouded world online between co-op sessions.', 'Plan access roles, player limits and the world’s difficulty settings.', 'Maintain regular save backups before updating the server.'],
+  '/euro-truck-sim-2-hosting': ['Host a dedicated Euro Truck Simulator 2 Convoy session.', 'Export the required server packages and document the DLC and mods used.', 'Verify that every driver starts with a compatible game configuration.'],
+  '/garrys-mod-hosting': ['Run a Garry’s Mod server for a custom mode or private session.', 'Choose a gamemode and check the Workshop collection it expects.', 'Test client downloads and validate access to required mounted content.'],
+  '/hytale-hosting': ['Plan a shared Hytale server for friends or a growing community.', 'Choose the server version and document any plugins or custom content.', 'Measure memory needs against the world and expected player count.'],
+  '/insurgency-sandstorm-hosting': ['Run a dedicated Insurgency: Sandstorm server for your group.', 'Configure map rotation, game modes and the player or bot limits.', 'Test custom content and mutators with a small group before opening access.'],
+  '/project-zomboid-hosting': ['Host a persistent Project Zomboid world with your own survival rules.', 'Set sandbox options and track Workshop items and mod IDs together.', 'Keep world and player data backups before changing the mod list.'],
+  '/rust-hosting': ['Run a Rust server with a map and wipe schedule your players can plan around.', 'Choose map size, player slots and any compatible plugins.', 'Monitor memory growth as structures, entities and player activity increase.'],
+  '/satisfactory-hosting': ['Run a Satisfactory world where your teammates can build on their own schedule.', 'Choose the save and set server access before inviting players.', 'Allow additional memory as the factory and world simulation grow.'],
+  '/team-fortress-2-hosting': ['Host Team Fortress 2 matches with a curated map rotation.', 'Set game rules and confirm your SourceMod plugins are compatible.', 'Test client downloads and rotate maps on a staging instance first.'],
+  '/terraria-hosting': ['Run a Terraria world for cooperative building and exploration.', 'Pick vanilla Terraria or a compatible tModLoader setup.', 'Keep separate backups of the world before switching game or mod versions.'],
+  '/valheim-hosting': ['Keep a Valheim world available for your group between sessions.', 'Choose the world seed, access password and crossplay requirements.', 'Back up both world files before moving a save or upgrading the server.'],
+}
+
+export const networks = {
+  '/network': ['Global Network', 'Explore the path between your users, regional infrastructure and the origin server.', [['Region selection', 'Deploy near the people accessing your service.'], ['Traffic paths', 'Compare routes from the networks your users actually connect through.'], ['Origin protection', 'Plan how your application receives filtered traffic.']]],
+  '/edge': ['Edge Infrastructure', 'Reduce routing distance by deploying services closer to users.', [['Measure first', 'Record latency and availability from representative locations.'], ['Place workloads', 'Choose the parts of the application that benefit from regional execution.'], ['Test failover', 'Plan where requests go when a regional endpoint becomes unavailable.']]],
+  '/nt': ['Serververse Transit', 'Connect a server on your own hardware to a public address through an encrypted tunnel.', [['Your server', 'Keep the workload on hardware you already manage.'], ['Encrypted tunnel', 'Connect the origin to the Serververse edge.'], ['Public endpoint', 'Publish a public IP or game port with Shield filtering.']]],
+  '/colocate': ['Data Center Colocation', 'Place your own equipment in a data center while retaining control of the hardware.', [['Rack footprint', 'List the rack units and mounting requirements for each device.'], ['Power budget', 'Estimate power peaks and redundancy requirements.'], ['Network access', 'Confirm uplink requirements and on-site support.']]],
+  '/shield': ['Serververse Shield', 'Filter unwanted traffic in multiple stages before it reaches your server.', [['OVH VAC', 'The upstream filtering layer.'], ['Cloudflare Magic Transit', 'The network filtering layer.'], ['Serververse filtering', 'The final layer before traffic reaches the origin.']]],
+}
+
+export const technicalTopics = {
+  '/aup': ['Scope and responsibilities', 'Prohibited activity', 'Reporting misuse'],
+  '/dp': ['Change review', 'Access controls', 'Credential handling'],
+  '/fup': ['Shared CPU use', 'Storage allocations', 'Network capacity'],
+  '/gdpr': ['Lawful purpose', 'Individual rights', 'Retention and deletion'],
+  '/privacy-policy': ['Data collection', 'How information is used', 'Privacy choices'],
+  '/refund-policy': ['Eligibility', 'Request deadlines', 'Refund processing'],
+  '/reseller/tos': ['Tenant accounts', 'Billing responsibilities', 'Support ownership'],
+  '/sla': ['Availability measurement', 'Covered exclusions', 'Service credits'],
+  '/terms': ['Service ordering', 'Billing and renewal', 'Account closure'],
+  '/migrate': ['Inventory services and dependencies', 'Verify a backup restore', 'Lower DNS TTL and rehearse rollback'],
+}

@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+  --color-canvas: #000;
+  --color-panel: #0a0a0a;
+  --color-raised: #111;
+  --color-line: #1a1a1a;
+  --color-ink: #ececec;
+  --color-muted: #b7b7b7;
+  --color-faint: #a3a3a3;
+  --color-accent: #8b5cf6;
+  --color-highlight: #a78bfa;
+  --color-deep: #5b21b6;
+}
+
+html { color-scheme: dark; scroll-padding-top: 96px; }
+@media (width < 768px) {
+  html { scroll-padding-top: 136px; }
+}
+body { min-width: 320px; min-height: 100vh; background: #000; color: #ececec; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid #a78bfa; outline-offset: 4px; }
+::selection { background: #5b21b6; color: #fff; }
+
+.infrastructure-grid {
+  background-image: linear-gradient(#8b5cf613 1px, transparent 1px), linear-gradient(90deg, #8b5cf613 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse 72% 72% at center, black 35%, transparent 85%);
+}
+
+.home-art { background: radial-gradient(ellipse at 72% 20%, #452272, #160d26 46%, #09060f 88%); }
+.home-art-cloud { background: radial-gradient(ellipse at 80% 10%, #443080, #181027 55%, #08070d); }
+.home-art-web { background: radial-gradient(ellipse at 71% 15%, #31275d, #101327 52%, #080810); }
+.home-art-labs { background: radial-gradient(ellipse at 82% 20%, #4c2063, #1c102d 50%, #0a070e); }
+.home-art-gaming { background: radial-gradient(ellipse at 69% 18%, #512a7f, #24113b 54%, #0c0814); }
+
+.home-theme {
+  --color-canvas: #10110f;
+  --color-panel: #161814;
+  --color-raised: #21241d;
+  --color-line: #32362d;
+  --color-white: #f3f1e8;
+  --color-ink: #ebede3;
+  --color-muted: #b8bdb1;
+  --color-faint: #a6ad9f;
+  --color-accent: #d2e49c;
+  --color-highlight: #dfebb9;
+  --color-deep: #526b47;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+.home-theme :focus-visible { outline-color: #d2e49c; }
+.home-theme ::selection { color: #172011; background: #d2e49c; }
+.home-theme .footer-wordmark { display: none; }
+.home-theme footer { background: #131511; }
+.home-theme footer > div:last-child { max-width: 1240px; }
+
+.home-kicker { color: #acb5a1; font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.home-heading { color: var(--color-white); font-size: clamp(2.1rem, 4.6vw, 3.5rem); font-weight: 800; line-height: 1.05; letter-spacing: -.055em; }
+.home-shield { --color-accent: #e1bb8f; --color-highlight: #ebcaa6; --color-deep: #775941; }
+.home-paper { --color-white: #161b14; --color-muted: #454d41; background: #e9ebe1; }
+.home-paper .home-kicker { color: #505e46; }
+.home-paper :focus-visible { outline-color: #4e623b; }
+
+@keyframes rack-float {
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes data-flow {
+  to { background-position-x: 24px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .rack-float { animation: rack-float 6s ease-in-out infinite; }
+  .network-flow { animation: data-flow 2.4s linear infinite; }
+}
